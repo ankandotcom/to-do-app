@@ -1,0 +1,141 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+    --bg-color: #0f172a;
+    --card-bg: rgba(30, 41, 59, 0.7);
+    --accent-color: #8b5cf6; 
+    --accent-glow: rgba(139, 92, 246, 0.4);
+    --text-main: #f8fafc;
+    --text-dim: #94a3b8;
+    --danger: #ef4444;
+    --success: #10b981;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    background: var(--card-bg);
+    padding: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--text-main);
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.container h2 i {
+    color: #fbbf24;
+    margin-left: 8px;
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-wrapper input {
+    width: 100%;
+    height: 55px;
+    font-size: 16px;
+    padding: 10px 65px 10px 15px;
+    outline: none;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    background: #0f172a;
+    color: var(--text-main);
+    transition: all 0.3s ease;
+}
+
+.input-wrapper input:focus {
+    box-shadow: 0 0 15px var(--accent-glow);
+    border-color: var(--accent-color);
+}
+
+.input-wrapper i {
+    position: absolute;
+    color: var(--text-main);
+    background: var(--accent-color);
+    top: 50%;
+    right: 6px;
+    transform: translateY(-50%);
+    font-size: 18px;
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.input-wrapper i:hover {
+    box-shadow: 0 5px 15px var(--accent-glow);
+    opacity: 0.9;
+}
+
+.task-list {
+    margin-top: 10px;
+}
+
+.task-list li {
+    list-style: none;
+    background: rgba(15, 23, 42, 0.6);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin-top: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    color: var(--text-main);
+    transition: all 0.2s ease;
+}
+
+.task-list li p {
+    word-break: break-all;
+    cursor: pointer;
+    user-select: none;
+    flex-grow: 1;
+    transition: all 0.2s ease;
+}
+
+.task-list li p.completed {
+    text-decoration: line-through;
+    color: var(--text-dim);
+    opacity: 0.5;
+}
+
+.btns {
+    display: flex;
+    gap: 15px;
+    color: var(--text-dim);
+    flex-shrink: 0;
+}
+
+.btns i {
+    cursor: pointer;
+    font-size: 16px;
+    transition: color 0.2s ease;
+}
+
+.btns i:nth-child(1):hover {
+    color: var(--success);
+}
+
+.btns i:nth-child(2):hover {
+    color: var(--danger);
+}
